@@ -1,0 +1,50 @@
+:host{all:initial}
+*{box-sizing:border-box;min-width:0}
+.panel,.reopen{--bg:#fff;--ink:#16181d;--muted:#5d6470;--line:#e3e6eb;--soft:#f1f4fa;--accent:#2f6bff;--bad:#d64545;--ok:#1f9d55;font:14px/1.5 system-ui,"Malgun Gothic",sans-serif;color:var(--ink)}
+@media (prefers-color-scheme:dark){.panel,.reopen{--bg:#181b21;--ink:#e8eaee;--muted:#9aa1ad;--line:#2a2f38;--soft:#20252e}}
+.panel{position:fixed;top:56px;right:0;bottom:0;width:min(400px,92vw);z-index:2147483000;background:var(--bg);border-left:1px solid var(--line);display:flex;flex-direction:column;box-shadow:-8px 0 24px rgba(0,0,0,.12)}
+.panel[hidden],.reopen[hidden]{display:none}
+.head{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);font-size:16px}
+.tabs{display:flex;gap:4px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.tabs button{flex:1;min-height:36px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:inherit;font-weight:600;cursor:pointer}
+.tabs button.on{background:var(--soft);color:var(--ink)}
+.status{margin:0;padding:0 14px;font-size:13px;color:var(--muted);min-height:0}
+.status:not(:empty){padding:8px 14px}
+.status.err{color:var(--bad)}
+.bar{display:block;width:calc(100% - 28px);height:6px;margin:0 14px 8px;border:0;border-radius:999px;overflow:hidden;background:var(--soft);accent-color:var(--accent)}
+.bar[hidden]{display:none}
+.bar::-webkit-progress-bar{background:var(--soft)}
+.bar::-webkit-progress-value{background:var(--accent);border-radius:999px;transition:width .3s}
+.body{flex:1;overflow-y:auto;padding:10px 12px 24px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.icon{border:0;background:transparent;min-width:36px;min-height:36px;border-radius:8px;font-size:16px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tools button,.drill button{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:transparent}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+.rows{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;padding:8px 6px;border-radius:8px}
+.row.on{background:var(--soft)}
+.time{border:0;background:transparent;color:var(--accent);font-variant-numeric:tabular-nums;padding:0;align-self:start;white-space:nowrap}
+.txt{cursor:pointer}
+.en{margin:0;font-size:15px}
+.ko{margin:2px 0 0;color:var(--muted);font-size:13px}
+.loop{grid-column:2;justify-self:start;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent)}
+h3{font-size:13px;color:var(--muted);margin:12px 4px 6px;font-weight:600}
+.items{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:10px 6px;border-bottom:1px solid var(--line)}
+.itext{margin:0;font-size:15px;font-weight:600}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;margin-right:6px;vertical-align:1px;color:#fff;background:#7a5af8}
+.tag.expression{background:#0e9384}
+.mean{margin:2px 0 0}
+.nuance{margin:2px 0 0;color:var(--muted);font-size:13px}
+.src{display:block;text-align:left;border:0;background:transparent;color:var(--accent);font-size:12px;padding:4px 0 0}
+.save{width:40px;height:40px;border-radius:50%;border:1px solid var(--accent);background:transparent;color:var(--accent);font-size:20px;align-self:start}
+.save.done{border-color:var(--ok);color:var(--ok)}
+.empty{color:var(--muted);text-align:center;padding:24px 8px}
+.reopen{position:fixed;right:0;top:50%;z-index:2147483000;writing-mode:vertical-rl;padding:12px 6px;border:1px solid var(--line);border-right:0;border-radius:8px 0 0 8px;background:var(--bg);font-weight:600}
+.panel{color-scheme:light dark}
+textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;resize:vertical}
+.drill p{margin:6px 0}
+.body>.tools{position:sticky;top:-10px;z-index:1;background:var(--bg);margin:-10px -12px 10px;padding:10px 12px;border-bottom:1px solid var(--line)}

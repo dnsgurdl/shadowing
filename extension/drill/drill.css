@@ -1,0 +1,12 @@
+.drill .itext{margin:0;font-size:18px;font-weight:600}
+.drill .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;margin-right:6px;vertical-align:2px;color:#fff;background:#7a5af8}
+.drill .tag.expression{background:#0e9384}
+.drill .mean{margin:2px 0 12px;color:var(--muted)}
+.drill .situation{font-size:16px;background:light-dark(#f1f4fa,#20252e);padding:12px 14px;border-radius:10px;margin:0 0 12px}
+.drill .verdict{font-size:18px;font-weight:700;margin:8px 0}
+.drill .verdict.ok{color:var(--ok)}.drill .verdict.bad{color:var(--bad)}
+.drill .mine{color:var(--muted)}
+.drill .errors{margin:4px 0 8px;padding-left:20px}
+.drill .aloud{background:light-dark(#eef7f1,#16261d);padding:10px 12px;border-radius:10px}
+.count{color:var(--muted);margin:0 0 12px}
+.empty{color:var(--muted);text-align:center;padding:24px 8px}
